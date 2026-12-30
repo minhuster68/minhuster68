@@ -3,7 +3,7 @@ Hello
 ## My name is Minh Vu Viet
  I'm a Mechatronics student at ROAB Lab
 
- Interested in Robotics, ROS2, Computer Vision, PCB, Matlab and CAD
+ Interested in Robotics, ROS2, Vision, Physical AI, Matlab and CAD
 
 -  Studied at Hanoi University of Science and Technology (HUST)
 -  You can contact me via
